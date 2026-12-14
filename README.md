@@ -70,4 +70,4 @@ python -m pip install -r requirements.txt
 streamlit run SQLGenPro.py
 ```
 
-Supply a local `authenticator.yml` for Streamlit Authenticator and set `OPENAI_API_KEY`, `DATABRICKS_SERVER_HOSTNAME`, `DATABRICKS_HTTP_PATH`, and `DATABRICKS_ACCESS_TOKEN` in your environment. Use a read-only identity on a dedicated demo schema because the application submits model-generated SQL. The public copy includes the core application files. The original datasets, notebooks, and Terraform deployment files are outside this repository. AWS, Azure, and OpenAI usage can incur charges. The supplied archives identify ProjectPro as the project source.
+Supply a local `authenticator.yml` for Streamlit Authenticator and set `OPENAI_API_KEY`, `DATABRICKS_SERVER_HOSTNAME`, `DATABRICKS_HTTP_PATH`, and `DATABRICKS_ACCESS_TOKEN` in your environment. Use a read-only identity on a dedicated demo schema because the application submits model-generated SQL. The public copy includes the core application files. The original datasets, notebooks, and Terraform deployment files are outside this repository. AWS, Azure, and OpenAI usage can incur charges. 
